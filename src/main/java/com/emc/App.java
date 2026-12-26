@@ -7,6 +7,6 @@ public class App {
 
     public static void main(String[] args) {
         System.out.println(greeting());
-        System.out.println("Built with Maven and automated using Jenkins + GitHub.");
+        System.out.println("Automatic build triggered by a GitHub commit.");
     }
 }
